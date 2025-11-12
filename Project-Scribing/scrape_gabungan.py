@@ -13,7 +13,7 @@ from selenium.webdriver.support import expected_conditions as EC
 list_video_scrape = [
     {
         'nama': 'Indonesia vs Arab Saudi',
-        'url': '    '
+        'url': 'https://youtu.be/D-74-10ZPJ4?si=aAmyyeRX792Vm-KR'
     },
     {
         'nama': 'Indonesia vs Iraq',
