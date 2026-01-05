@@ -1,4 +1,6 @@
+
 ⚽ Sentiment Analysis: Indonesia's World Cup Qualification Failure
+
 📝 Deskripsi Proyek
 Proyek ini merupakan Scribing & Sentiment Analysis yang bertujuan untuk mengeksplorasi opini publik mengenai kegagalan Timnas Indonesia dalam kualifikasi Piala Dunia. Data diambil secara otomatis (scraping) dari kolom komentar video YouTube terkait untuk memahami pola emosi masyarakat, kritik terhadap federasi, maupun dukungan yang tersisa bagi para pemain.
 
